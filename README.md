@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Wage-Garnishment-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Wage-Garnishment-Administration?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Wage-Garnishment-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Wage-Garnishment-Administration?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -82,19 +82,19 @@ Standalone wage garnishment compliance engines operate as a specialized micro-ve
 
 No dedicated, production-grade open-source wage garnishment administration platform exists. The open-source options below are **payroll and HRMS systems with generic deduction fields**—they do not enforce CCPA limits, state-specific caps, statutory priority rules, or agency remittance workflows out of the box.
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source ERP suite with a payroll module (Community & Enterprise) that can represent garnishments as salary structure deduction rules, though statutory limits, multi-order priority, and agency remittance must be configured manually.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Open-source ERP platform with salary slip and deduction components capable of tracking fixed or formula-based wage deductions, without built-in CCPA or state garnishment rule engines.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Dedicated open-source HR and payroll application built on the Frappe framework; supports custom salary components for post-tax deductions, requiring manual maintenance of jurisdictional garnishment caps.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Open-source HRMS with a payroll module that supports post-tax deductions including garnishments within its calculation flow (base salary → leave adjustments → allowances → gross pay → pre-tax deductions → taxes → post-tax deductions → net pay). Garnishments are configured as deduction types without jurisdiction-specific limits, priority rules, or agency remittance automation; all compliance logic must be managed manually.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Open-source HR management system supporting employee records and basic salary/deduction tracking; requires custom extensions or external payroll integration for garnishment compliance and remittance.
 
 
